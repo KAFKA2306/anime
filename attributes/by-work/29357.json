@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29357",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357",
+  "attribute_fetched_at": "2026-11-24T04:57:47.102Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "MIDNIGHT EYE ゴクウ",
+    "synopsis": "「コブラ」と並び原作・寺沢武一の代表作となるハードボイルドサイバーアクションの決定版『MIDNIGHT EYE ゴクウ』! 近未来東京を舞台に世界中のコンピューターと直結し操作できる左目、「神の目」を手にした私立探偵ゴクウの活躍を描いたストーリー。1987年スコラの漫画雑誌コミックバーガーにて連載し、1989年に全2作がOVA化。原作の世界観をそのままに『アニマトリックス』『妖獣都市』の川尻善昭が監督、『時をかける少女』『DEATH NOTE』のマッドハウスが制作を手がけた1980年代OVAの最高傑作。",
+    "staff_text": "原作:寺沢武一/監督:川尻善昭/脚本:寺沢武一、中西隆三/キャラクターデザイン・作画監督:浜崎博嗣/音楽:タケカワユキヒデ、KAZZ TOYAMA/エンディングテーマ:「Fighting In The Danger」葛城ユキ/制作協力:東映アニメーション・マッドハウス/製作:寺沢プロダクション、東映ビデオ",
+    "official_genres": [
+      "アクション/バトル",
+      "SF/ファンタジー"
+    ],
+    "production_year": 1989,
+    "source": "network",
+    "sha256": "395af90beef345e70c951ab26811c70e3adae150b10a87c06a06328c63f042b2"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "SF/ファンタジー"
+  ],
+  "production_year": 1989,
+  "original_credit": "寺沢武一",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "バトル・アクション",
+    "ミステリー",
+    "近未来",
+    "現代日本",
+    "推理・謎解き"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "バトル・アクション"
+    ],
+    "subgenre": [
+      "ミステリー"
+    ],
+    "setting": [
+      "近未来",
+      "現代日本"
+    ],
+    "theme": [
+      "推理・謎解き"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "寺沢武一",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "アクション/バトル",
+        "SF/ファンタジー"
+      ],
+      "matched_terms": [
+        "未来",
+        "近未来"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "SF/ファンタジー"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "近未来": [
+            "近未来"
+          ],
+          "現代日本": [
+            "東京"
+          ]
+        },
+        "theme": {
+          "推理・謎解き": [
+            "探偵"
+          ]
+        },
+        "motif": {},
+        "subgenre": {
+          "ミステリー": [
+            "探偵"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+    }
+  }
+}

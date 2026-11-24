@@ -3,19 +3,19 @@
   "year": 1989,
   "source_tag_id": "T0004847",
   "source_url": "https://animestore.docomo.ne.jp/animestore/tag_pc?tagId=T0004847",
-  "generated_at": "2026-11-17T02:57:27.875Z",
-  "declared_count": 52,
-  "official_json_count": 52,
-  "count": 52,
-  "content_sha256": "c31cb54a994825a4c0fa31f1b52859ece8b647d55321f090ddecbfab660d24a0",
+  "generated_at": "2026-11-24T04:49:12.325Z",
+  "declared_count": 53,
+  "official_json_count": 53,
+  "count": 53,
+  "content_sha256": "ee4fc980ad0e90da1c4de9bb284bd4c6859deadc1d83af29e21362da36d06c7e",
   "works": [
     {
       "work_id": "10928",
       "title": "100万年地球の旅　バンダーブック",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10928",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/09/28/SM0MSg/10928_1_2.png?1551180646000",
-      "favorite_count": 967,
-      "my_list_count": 1679,
+      "favorite_count": 969,
+      "my_list_count": 1684,
       "work_type_list": [
         "anime"
       ],
@@ -128,12 +128,144 @@
       }
     },
     {
+      "work_id": "29357",
+      "title": "MIDNIGHT EYE ゴクウ",
+      "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357",
+      "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/93/57/H_lBUA/29357_1_2.png?1791427453500",
+      "favorite_count": 1375,
+      "my_list_count": 2164,
+      "work_type_list": [
+        "anime"
+      ],
+      "work_icons": [
+        "new",
+        "r15"
+      ],
+      "vod_type": "svod",
+      "age_limit_type": "2",
+      "extraction_method": "official-json-direct",
+      "extraction_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "title_source": "official-json",
+      "title_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "count_source": "official-json",
+      "count_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "extraction_sources": [
+        "official-json"
+      ],
+      "year": 1989,
+      "source_tag_id": "T0004847",
+      "source_tag_url": "https://animestore.docomo.ne.jp/animestore/tag_pc?tagId=T0004847",
+      "ontology_version": "2.0.0",
+      "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357",
+      "attribute_fetched_at": "2026-11-24T04:57:47.102Z",
+      "cache_status": "network-fetched",
+      "official_genres": [
+        "アクション/バトル",
+        "SF/ファンタジー"
+      ],
+      "production_year": 1989,
+      "original_credit": "寺沢武一",
+      "source_origin": null,
+      "primary_genre": "SF",
+      "speculative_genres": [
+        "SF"
+      ],
+      "speculative_genre_status": "classified",
+      "canonical_tags": [
+        "SF",
+        "バトル・アクション",
+        "ミステリー",
+        "近未来",
+        "現代日本",
+        "推理・謎解き"
+      ],
+      "ontology_facets": {
+        "source": [],
+        "genre": [
+          "SF",
+          "バトル・アクション"
+        ],
+        "subgenre": [
+          "ミステリー"
+        ],
+        "setting": [
+          "近未来",
+          "現代日本"
+        ],
+        "theme": [
+          "推理・謎解き"
+        ],
+        "motif": [],
+        "format": []
+      },
+      "classification_status": "classified",
+      "attribute_confidence": {
+        "source_origin": "unknown",
+        "primary_genre": "derived",
+        "canonical_tags": "derived",
+        "ontology_facets": "derived"
+      },
+      "attribute_evidence": {
+        "source_origin": {
+          "rule_id": "origin.unclassified-credit",
+          "matched_terms": [],
+          "evidence_text": "寺沢武一",
+          "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+        },
+        "primary_genre": {
+          "rule_id": "genre.sf-signal-dominant",
+          "official_genres": [
+            "アクション/バトル",
+            "SF/ファンタジー"
+          ],
+          "matched_terms": [
+            "未来",
+            "近未来"
+          ],
+          "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+        },
+        "canonical_tags": {
+          "rule_id": "tags.official-plus-ontology-v2",
+          "official_genres": [
+            "アクション/バトル",
+            "SF/ファンタジー"
+          ],
+          "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+        },
+        "ontology_facets": {
+          "rule_id": "ontology.keyword-plus-official-metadata-v2",
+          "matched_terms": {
+            "setting": {
+              "近未来": [
+                "近未来"
+              ],
+              "現代日本": [
+                "東京"
+              ]
+            },
+            "theme": {
+              "推理・謎解き": [
+                "探偵"
+              ]
+            },
+            "motif": {},
+            "subgenre": {
+              "ミステリー": [
+                "探偵"
+              ]
+            }
+          },
+          "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29357"
+        }
+      }
+    },
+    {
       "work_id": "27293",
       "title": "OVA「エリアル」",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27293",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/72/93/EfgbdQ/27293_1_2.png?1724055334482",
-      "favorite_count": 1913,
-      "my_list_count": 2745,
+      "favorite_count": 1920,
+      "my_list_count": 2756,
       "work_type_list": [
         "anime"
       ],
@@ -270,8 +402,8 @@
       "title": "RIDING BEAN",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10822",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/08/22/WDcr7Q/10822_1_2.png?1552445763000",
-      "favorite_count": 2576,
-      "my_list_count": 3585,
+      "favorite_count": 2586,
+      "my_list_count": 3598,
       "work_type_list": [
         "anime"
       ],
@@ -388,8 +520,8 @@
       "title": "The Borgman Last battle",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10637",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/06/37/ypAB8w/10637_1_2.png?1551421868000",
-      "favorite_count": 1267,
-      "my_list_count": 1867,
+      "favorite_count": 1270,
+      "my_list_count": 1873,
       "work_type_list": [
         "anime"
       ],
@@ -397,11 +529,11 @@
       "vod_type": "svod",
       "age_limit_type": "0",
       "extraction_method": "official-json-direct",
-      "extraction_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "extraction_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=40&length=20&mainKeyVisualSize=2&tagId=T0004847",
       "title_source": "official-json",
-      "title_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "title_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=40&length=20&mainKeyVisualSize=2&tagId=T0004847",
       "count_source": "official-json",
-      "count_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=20&length=20&mainKeyVisualSize=2&tagId=T0004847",
+      "count_source_url": "https://animestore.docomo.ne.jp/animestore/rest/WS000106?start=40&length=20&mainKeyVisualSize=2&tagId=T0004847",
       "extraction_sources": [
         "official-json"
       ],
@@ -486,8 +618,8 @@
       "title": "アイドル伝説 えり子",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10422",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/04/22/dlTm0Q/10422_1_2.png?1551174335000",
-      "favorite_count": 2436,
-      "my_list_count": 3955,
+      "favorite_count": 2437,
+      "my_list_count": 3962,
       "work_type_list": [
         "anime"
       ],
@@ -594,8 +726,8 @@
       "title": "ヴイナス戦記",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23983",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/39/83/ITnNkg/23983_1_2.png?1589879060000",
-      "favorite_count": 4873,
-      "my_list_count": 5720,
+      "favorite_count": 4881,
+      "my_list_count": 5729,
       "work_type_list": [
         "anime"
       ],
@@ -755,7 +887,7 @@
       "title": "ウメ屋雑貨店　ぼくたちのひみつ",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25507",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/55/07/X1iS4g/25507_1_2.png?1681101991461",
-      "favorite_count": 200,
+      "favorite_count": 204,
       "my_list_count": 328,
       "work_type_list": [
         "anime"
@@ -853,8 +985,8 @@
       "title": "エディ＆エミィのイニシャルリングは2人で",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25508",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/55/08/OBzQ4Q/25508_1_2.png?1681101940133",
-      "favorite_count": 313,
-      "my_list_count": 402,
+      "favorite_count": 314,
+      "my_list_count": 404,
       "work_type_list": [
         "anime"
       ],
@@ -967,8 +1099,8 @@
       "title": "クラッシャージョウ　最終兵器アッシュ",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28361",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/83/61/ySlpWw/28361_1_2.png?1759307408174",
-      "favorite_count": 2176,
-      "my_list_count": 2889,
+      "favorite_count": 2194,
+      "my_list_count": 2909,
       "work_type_list": [
         "anime"
       ],
@@ -1101,8 +1233,8 @@
       "title": "クラッシャージョウ　氷結監獄の罠",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28360",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/83/60/ROsKBw/28360_1_2.png?1759307546548",
-      "favorite_count": 2166,
-      "my_list_count": 2909,
+      "favorite_count": 2184,
+      "my_list_count": 2924,
       "work_type_list": [
         "anime"
       ],
@@ -1227,8 +1359,8 @@
       "title": "クレオパトラD.C.",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28043",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/80/43/25-TYg/28043_1_2.png?1749529331438",
-      "favorite_count": 1651,
-      "my_list_count": 2739,
+      "favorite_count": 1667,
+      "my_list_count": 2756,
       "work_type_list": [
         "anime"
       ],
@@ -1356,8 +1488,8 @@
       "title": "けろけろけろっぴの大冒険",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25493",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/54/93/JVyWZA/25493_1_2.png?1671093081664",
-      "favorite_count": 980,
-      "my_list_count": 972,
+      "favorite_count": 983,
+      "my_list_count": 975,
       "work_type_list": [
         "anime"
       ],
@@ -1568,8 +1700,8 @@
       "title": "シートン動物記",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20145",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/01/45/8K0aMQ/20145_1_2.png?1551180936000",
-      "favorite_count": 2322,
-      "my_list_count": 3583,
+      "favorite_count": 2325,
+      "my_list_count": 3587,
       "work_type_list": [
         "anime"
       ],
@@ -1673,8 +1805,8 @@
       "title": "シティーハンター3",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21707",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/17/07/PVfS3A/21707_1_2.png?1551267669000",
-      "favorite_count": 22201,
-      "my_list_count": 20081,
+      "favorite_count": 22231,
+      "my_list_count": 20115,
       "work_type_list": [
         "anime"
       ],
@@ -1767,7 +1899,7 @@
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23515",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/35/15/4I182g/23515_1_2.png?1580891591000",
       "favorite_count": 464,
-      "my_list_count": 696,
+      "my_list_count": 697,
       "work_type_list": [
         "anime"
       ],
@@ -1878,8 +2010,8 @@
       "title": "ジャングル大帝 （1989）",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10916",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/09/16/61ZXgA/10916_1_2.png?1551183448000",
-      "favorite_count": 2801,
-      "my_list_count": 4304,
+      "favorite_count": 2803,
+      "my_list_count": 4311,
       "work_type_list": [
         "anime"
       ],
@@ -1985,8 +2117,8 @@
       "title": "たいむとらぶる トンデケマン!",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10435",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/04/35/fkSipw/10435_1_2.png?1551175855000",
-      "favorite_count": 883,
-      "my_list_count": 1298,
+      "favorite_count": 886,
+      "my_list_count": 1299,
       "work_type_list": [
         "anime"
       ],
@@ -2078,8 +2210,8 @@
       "title": "ドラゴンクエスト ≪勇者アベル伝説≫",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11080",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/10/80/f61W5A/11080_1_2.png?1551183629000",
-      "favorite_count": 23481,
-      "my_list_count": 33739,
+      "favorite_count": 23499,
+      "my_list_count": 33800,
       "work_type_list": [
         "anime"
       ],
@@ -2210,8 +2342,8 @@
       "title": "ドラゴンボールＺ",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22901",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/29/01/MZeG7A/22901_1_2.png?1562646761000",
-      "favorite_count": 60191,
-      "my_list_count": 61282,
+      "favorite_count": 60290,
+      "my_list_count": 61405,
       "work_type_list": [
         "anime"
       ],
@@ -2346,8 +2478,8 @@
       "title": "ピーターパンの冒険",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20198",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/01/98/IeVvMA/20198_1_2.png?1551177917000",
-      "favorite_count": 3453,
-      "my_list_count": 5778,
+      "favorite_count": 3457,
+      "my_list_count": 5789,
       "work_type_list": [
         "anime"
       ],
@@ -2451,8 +2583,8 @@
       "title": "ひみつのアッコちゃん",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24918",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/49/18/Slexfg/24918_1_2.png?1626674463000",
-      "favorite_count": 1642,
-      "my_list_count": 1863,
+      "favorite_count": 1647,
+      "my_list_count": 1866,
       "work_type_list": [
         "anime"
       ],
@@ -2571,8 +2703,8 @@
       "title": "ひみつのアッコちゃん　海だ！おばけだ！！夏祭り",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24917",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/49/17/3KbGXA/24917_1_2.png?1626674484000",
-      "favorite_count": 537,
-      "my_list_count": 641,
+      "favorite_count": 544,
+      "my_list_count": 643,
       "work_type_list": [
         "anime"
       ],
@@ -2780,8 +2912,8 @@
       "title": "ファイブスター物語",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10641",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/06/41/04kMIA/10641_1_2.png?1551422514000",
-      "favorite_count": 26902,
-      "my_list_count": 32429,
+      "favorite_count": 26964,
+      "my_list_count": 32537,
       "work_type_list": [
         "anime"
       ],
@@ -2930,8 +3062,8 @@
       "title": "プロジェクトA子 完結編",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10167",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/01/67/sNOZNA/10167_1_2.png?1551181967000",
-      "favorite_count": 1814,
-      "my_list_count": 2312,
+      "favorite_count": 1826,
+      "my_list_count": 2317,
       "work_type_list": [
         "anime"
       ],
@@ -3035,8 +3167,8 @@
       "title": "ぽこぽんの里帰り",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25506",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/55/06/NDVQsA/25506_1_2.png?1681102031802",
-      "favorite_count": 197,
-      "my_list_count": 280,
+      "favorite_count": 199,
+      "my_list_count": 281,
       "work_type_list": [
         "anime"
       ],
@@ -3133,8 +3265,8 @@
       "title": "ヤンキー烈風隊",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26239",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/62/39/eTgRlg/26239_1_2.png?1681180259574",
-      "favorite_count": 1052,
-      "my_list_count": 1786,
+      "favorite_count": 1059,
+      "my_list_count": 1791,
       "work_type_list": [
         "anime"
       ],
@@ -3238,8 +3370,8 @@
       "title": "ルパン三世TVSP #01 バイバイ・リバティー・危機一発！",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21750",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/17/50/vCAZvg/21750_1_2.png?1551348295000",
-      "favorite_count": 7503,
-      "my_list_count": 9863,
+      "favorite_count": 7517,
+      "my_list_count": 9880,
       "work_type_list": [
         "anime"
       ],
@@ -3356,8 +3488,8 @@
       "title": "レイナ剣狼伝説Ⅲ",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10440",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/04/40/1-sMjg/10440_1_2.png?1551423317000",
-      "favorite_count": 1282,
-      "my_list_count": 1632,
+      "favorite_count": 1284,
+      "my_list_count": 1638,
       "work_type_list": [
         "anime"
       ],
@@ -3494,8 +3626,8 @@
       "title": "悪魔くん",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23089",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/30/89/Cte8Yw/23089_1_2.png?1574411486000",
-      "favorite_count": 6832,
-      "my_list_count": 8320,
+      "favorite_count": 6846,
+      "my_list_count": 8345,
       "work_type_list": [
         "anime"
       ],
@@ -3628,8 +3760,8 @@
       "title": "悪魔くん（劇場版）",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24916",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/49/16/isho6g/24916_1_2.png?1626674407000",
-      "favorite_count": 2036,
-      "my_list_count": 2150,
+      "favorite_count": 2044,
+      "my_list_count": 2156,
       "work_type_list": [
         "anime"
       ],
@@ -3761,8 +3893,8 @@
       "title": "海の闇、月の影",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11349",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/13/49/1JHjIw/11349_1_2.png?1579781355000",
-      "favorite_count": 677,
-      "my_list_count": 2126,
+      "favorite_count": 684,
+      "my_list_count": 2133,
       "work_type_list": [
         "anime"
       ],
@@ -3886,8 +4018,8 @@
       "title": "鎧伝サムライトルーパー 輝煌帝伝説",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28224",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/82/24/7qSutA/28224_1_2.png?1756086908785",
-      "favorite_count": 2320,
-      "my_list_count": 2300,
+      "favorite_count": 2322,
+      "my_list_count": 2301,
       "work_type_list": [
         "anime"
       ],
@@ -3992,8 +4124,8 @@
       "title": "鎧伝サムライトルーパー外伝",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28223",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/82/23/70t4Dw/28223_1_2.png?1756086969325",
-      "favorite_count": 2308,
-      "my_list_count": 2304,
+      "favorite_count": 2310,
+      "my_list_count": 2305,
       "work_type_list": [
         "anime"
       ],
@@ -4090,8 +4222,8 @@
       "title": "機動警察パトレイバー　ON TELEVISION",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10363",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/03/63/NBU8MQ/10363_1_2.png?1551175924000",
-      "favorite_count": 40429,
-      "my_list_count": 48081,
+      "favorite_count": 40494,
+      "my_list_count": 48169,
       "work_type_list": [
         "anime"
       ],
@@ -4225,8 +4357,8 @@
       "title": "機動警察パトレイバー劇場版",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10247",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/02/47/v1L2hw/10247_1_2.png?1582853503000",
-      "favorite_count": 27002,
-      "my_list_count": 27248,
+      "favorite_count": 27055,
+      "my_list_count": 27326,
       "work_type_list": [
         "anime"
       ],
@@ -4342,8 +4474,8 @@
       "title": "御先祖様万々歳！",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28615",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/86/15/NuvSzw/28615_1_2.png?1767682209897",
-      "favorite_count": 1750,
-      "my_list_count": 2358,
+      "favorite_count": 1764,
+      "my_list_count": 2376,
       "work_type_list": [
         "anime"
       ],
@@ -4448,7 +4580,7 @@
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23296",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/32/96/6pdZFg/23296_1_2.png?1580193034000",
       "favorite_count": 1643,
-      "my_list_count": 1582,
+      "my_list_count": 1585,
       "work_type_list": [
         "anime"
       ],
@@ -4545,8 +4677,8 @@
       "title": "手塚治虫物語　ぼくは孫悟空",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24084",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/40/84/spMtGA/24084_1_2.png?1594947671000",
-      "favorite_count": 545,
-      "my_list_count": 618,
+      "favorite_count": 546,
+      "my_list_count": 622,
       "work_type_list": [
         "anime"
       ],
@@ -4646,8 +4778,8 @@
       "title": "小松左京アニメ劇場",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23993",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/39/93/Evhe6Q/23993_1_2.png?1591758008000",
-      "favorite_count": 898,
-      "my_list_count": 760,
+      "favorite_count": 900,
+      "my_list_count": 762,
       "work_type_list": [
         "anime"
       ],
@@ -4741,8 +4873,8 @@
       "title": "笑ゥせぇるすまん（89～93年）【デジタルリマスター版】",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21482",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/14/82/fDBtWw/21482_1_2.png?1551267228000",
-      "favorite_count": 13941,
-      "my_list_count": 14863,
+      "favorite_count": 13951,
+      "my_list_count": 14883,
       "work_type_list": [
         "anime"
       ],
@@ -4841,8 +4973,8 @@
       "title": "新ビックリマン",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26163",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/61/63/2Vigqw/26163_1_2.png?1675832437425",
-      "favorite_count": 1877,
-      "my_list_count": 2287,
+      "favorite_count": 1880,
+      "my_list_count": 2297,
       "work_type_list": [
         "anime"
       ],
@@ -4939,8 +5071,8 @@
       "title": "真魔神英雄伝ワタル 魔神山編",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26854",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/68/54/wchVVw/26854_1_2.png?1703233964397",
-      "favorite_count": 2768,
-      "my_list_count": 2680,
+      "favorite_count": 2777,
+      "my_list_count": 2689,
       "work_type_list": [
         "anime"
       ],
@@ -5056,8 +5188,8 @@
       "title": "聖闘士星矢　最終聖戦の戦士たち",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24707",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/47/07/891BrA/24707_1_2.png?1620792144000",
-      "favorite_count": 2017,
-      "my_list_count": 1923,
+      "favorite_count": 2038,
+      "my_list_count": 1941,
       "work_type_list": [
         "anime"
       ],
@@ -5180,8 +5312,8 @@
       "title": "青いブリンク",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24082",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/40/82/5rD51w/24082_1_2.png?1596072608000",
-      "favorite_count": 1728,
-      "my_list_count": 2266,
+      "favorite_count": 1733,
+      "my_list_count": 2271,
       "work_type_list": [
         "anime"
       ],
@@ -5273,8 +5405,8 @@
       "title": "戦え！超ロボット生命体　トランスフォーマーＶ",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11492",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/14/92/lAuv0A/11492_1_2.png?1551177168000",
-      "favorite_count": 3518,
-      "my_list_count": 4251,
+      "favorite_count": 3524,
+      "my_list_count": 4252,
       "work_type_list": [
         "anime"
       ],
@@ -5397,8 +5529,8 @@
       "title": "短編ユニコ　黒い雲と白い羽",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25482",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/54/82/zPDjmw/25482_1_2.png?1682413259815",
-      "favorite_count": 677,
-      "my_list_count": 789,
+      "favorite_count": 678,
+      "my_list_count": 791,
       "work_type_list": [
         "anime"
       ],
@@ -5495,7 +5627,7 @@
       "title": "地底人Ⅰ これが噂の地底人　とにかく上が悪いんや",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25759",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/57/59/aOB58w/25759_1_2.png?1659488410092",
-      "favorite_count": 444,
+      "favorite_count": 446,
       "my_list_count": 430,
       "work_type_list": [
         "anime"
@@ -5691,8 +5823,8 @@
       "title": "超獣機神ダンクーガ 白熱の終章",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10139",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/1/01/39/0Dm6Lg/10139_1_2.png?1551175644000",
-      "favorite_count": 4410,
-      "my_list_count": 4642,
+      "favorite_count": 4415,
+      "my_list_count": 4648,
       "work_type_list": [
         "anime"
       ],
@@ -5823,8 +5955,8 @@
       "title": "天空戦記シュラト",
       "detail_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27129",
       "image_url": "https://cs1.animestore.docomo.ne.jp/anime/2/71/29/5n95mQ/27129_1_2.png?1716189500089",
-      "favorite_count": 5656,
-      "my_list_count": 7144,
+      "favorite_count": 5666,
+      "my_list_count": 7160,
       "work_type_list": [
         "anime"
       ],
@@ -5962,8 +6094,8 @@
     }
   ],
   "attribute_coverage": {
-    "enriched_count": 52,
-    "total_count": 52,
+    "enriched_count": 53,
+    "total_count": 53,
     "coverage_ratio": 1,
     "ontology_version": "2.0.0"
   }
