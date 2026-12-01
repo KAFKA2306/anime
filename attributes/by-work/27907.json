@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "27907",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27907",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士Ζガンダム -星を継ぐ者-",
+    "synopsis": "「機動戦士Ζガンダム」の劇場化第一弾。宇宙世紀0087年。ティターンズとエゥーゴの対立で、宇宙は再び戦乱の時を迎えた。エゥーゴのパイロット・カミーユは、クワトロがシャアであることを知る。一方、地球に幽閉されていたアムロもまた動き出そうとしていた。新時代の流れは、次第に三人を結びつけていくのだった。",
+    "staff_text": "原作・脚本・絵コンテ・総監督:富野由悠季/製作:吉井孝幸/企画:内田健二/原案:矢立 肇/プロデューサー:松村圭一、久保 聡/キャラクターデザイン:安彦良和/メカニカルデザイン:大河原邦男、藤田一己/キャラクター作画監督:恩田尚之/メカニカル作画監督:仲 盛文/美術監督:東 潤一、甲斐政俊/デジタル色彩設計:すずきたかこ/撮影監督:木部さおり/編集:山森重之/スタジオ演出:松尾 衡/音楽:三枝成彰/テーマ曲:Gackt/音響監督:藤野貞義/製作協力:バンダイビジュアル/企画・製作:サンライズ/配給:松竹",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 2005,
+    "source": "network",
+    "sha256": "d554543941f417625bdbc412b792b16acd6349aedcf37f2e53164ba4a4a35d55"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 2005,
+  "original_credit": "矢立 肇",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "スペースオペラ",
+    "ロボットSF",
+    "宇宙"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "スペースオペラ",
+      "ロボットSF"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27907"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [
+        "宇宙"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27907"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27907"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "宇宙"
+          ]
+        },
+        "theme": {},
+        "motif": {},
+        "subgenre": {
+          "スペースオペラ": [
+            "宇宙"
+          ],
+          "ロボットSF": [
+            "パイロット"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27907"
+    }
+  }
+}

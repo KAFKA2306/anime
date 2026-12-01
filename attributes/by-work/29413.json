@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29413",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29413",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "役者放談【ディレクターズ・カット版】",
+    "synopsis": "“声優”のお仕事について、MCとゲストが自由に語り合うトーク番組。声優としての姿勢や考え方、それぞれの演技や仕事に対する向き合い方についてなど、一歩も二歩も踏み込んだトークを展開していきます。現役で活躍する声優たちのプロフェッショナルなトークは、これから声優を目指す人たちにもぜひ聞いてほしい内容が盛りだくさん!MCには、数々の人気作品に出演するベテラン、中尾隆聖さんをお迎え。中尾さんだからこそ引き出せるトークの数々にご期待ください。",
+    "staff_text": "企画:関口 賢(フロンティアワークス)/構成:児玉拓己(MFS)/撮影技術:スパイラルビジョン/編集:竹本 歩/音効・MA:嶋田 茂/ディレクター:川上 優/プロデューサー:甲斐絢子(フロンティアワークス)、佐々木達也(アイズ)/制作協力:AISS/制作著作:フロンティアワークス",
+    "official_genres": [
+      "ライブ/ラジオ/etc."
+    ],
+    "production_year": 2026,
+    "source": "network",
+    "sha256": "aa02c3e075e5f76c12d696b384065a235f9abaedbc378679e43cf5b0c173cea5"
+  },
+  "official_genres": [
+    "ライブ/ラジオ/etc."
+  ],
+  "production_year": 2026,
+  "original_credit": null,
+  "source_origin": null,
+  "primary_genre": "ライブ・ラジオ・その他",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ライブ・ラジオ・その他",
+    "職業・仕事",
+    "創作・芸能"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ライブ・ラジオ・その他"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "職業・仕事",
+      "創作・芸能"
+    ],
+    "motif": [],
+    "format": [
+      "ライブ・ラジオ・その他"
+    ]
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29413"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ライブ/ラジオ/etc."
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29413"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ライブ/ラジオ/etc."
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29413"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "職業・仕事": [
+            "仕事"
+          ],
+          "創作・芸能": [
+            "声優"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29413"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "25427",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25427",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士ガンダム THE ORIGIN VI 誕生 赤い彗星",
+    "synopsis": "宇宙世紀0079年1月23日、サイド5、ルウムでジオン、地球連邦の雌雄を決する戦いが始まった。圧倒的劣勢に追い込まれたジオンは、秘策である人型兵器「モビルスーツ」で編成した特別強襲大隊を投入し戦況を一気に逆転させ、大勝利を収める。なかでも、ジオン軍のシャア・アズナブルは、赤いモビルスーツ「ザクII」で戦果を上げ少佐に昇進、「赤い彗星」の異名をとる。ルウム会戦後、地球連邦軍はジオンに反撃すべく「V作戦」を計画。その裏側で、サイド7の少年アムロ・レイは自ら行動し、新兵器「ガンダム」の秘密を探っていた。一方、地球の南極大陸でのジオン、地球連邦の両軍の高官がそろう早期和平交渉の場でルナツーから世界中にある声明が発信される...。",
+    "staff_text": "原作:矢立肇、富野由悠季(「機動戦士ガンダム」より)/漫画原作:安彦良和(KADOKAWA「機動戦士ガンダムTHE ORIGIN」より)/キャラクターデザイン:安彦良和、ことぶきつかさ/オリジナルメカニカルデザイン:大河原邦男/メカニカルデザイン:カトキハジメ、山根公利、明貴美加、アストレイズ/脚本:隅沢克之/演出:原田奈奈、カトキハジメ/総作画監督:西村博之/メカニカル総作画監督:鈴木卓也/美術監督:東 潤一/美術設定:兒玉陽平/軍装装備デザイン:草彅琢仁/ディスプレイデザイン:佐山善則/SF考証:鹿野 司/色彩設計:安部なぎさ/撮影監督:葛山剛士/CGディレクター:長嶋晋平/編集:吉武将人/音響監督:藤野貞義/音響効果:西村睦弘/音楽:服部隆之/総監督:安彦良和/企画・製作:サンライズ",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 2018,
+    "source": "network",
+    "sha256": "0ceb292b89d34331c59afe0607a944e62620af368be36f7ef6d408a45f6c6dcc"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 2018,
+  "original_credit": "矢立肇、富野由悠季(「機動戦士ガンダム」より)",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "スペースオペラ",
+    "宇宙",
+    "軍事"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "スペースオペラ"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [],
+    "motif": [
+      "軍事",
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立肇、富野由悠季(「機動戦士ガンダム」より)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25427"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [
+        "宇宙"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25427"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25427"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "宇宙"
+          ]
+        },
+        "theme": {},
+        "motif": {
+          "軍事": [
+            "兵器"
+          ]
+        },
+        "subgenre": {
+          "スペースオペラ": [
+            "宇宙"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25427"
+    }
+  }
+}

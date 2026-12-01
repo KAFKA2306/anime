@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "28667",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28667",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "特別編集版『機動戦士ガンダム 鉄血のオルフェンズ ウルズハント -小さな挑戦者の軌跡-』/『機動戦士ガンダム 鉄血のオルフェンズ』10周年記念新作短編「幕間の楔」",
+    "synopsis": "――P.D.323 ギャラルホルンによるアーブラウ中央議会への政治介入事件は、モビルスーツを使った武力行使にまで発展。事件を終結に導いたのは、鉄華団と呼ばれる火星から来た少年たちだった。金星に浮かぶラドニッツァ・コロニーで生まれ育ったウィスタリオ・アファムの耳にも、鉄華団の活躍は届いていた。火星との開拓競争に敗北した金星は、四大経済圏も興味を示さない辺境惑星。住人はIDすら持たず、今は罪人の流刑地として使われるだけ。そんな生まれ故郷の現状を変えたいと願うウィスタリオの前に現れたのは、「ウルズハント」の水先案内人を名乗るひとりの少女だった。「おめでとうございます。あなたは『ウルズハント』の参加資格を得ました」 少女との出会いにいざなわれ、ウィスタリオはコロニーすら易々と買うことのできる莫大な賞金を懸けたレース......「ウルズハント」の入口に立たされていた。",
+    "staff_text": "企画・制作:サンライズ/原作:矢立 肇・富野由悠季/監督:長井龍雪/特別編集版構成・脚本:土屋理敬/シリーズ監修:鴨志田 一/『幕間の楔』脚本:岡田麿里/キャラクターデザイン原案:伊藤 悠/キャラクターデザイン:千葉道徳/メカニックデザイン:鷲尾直広・海老川兼武/『ウルズハント』メカニックデザイン:形部一平・篠原 保・寺岡賢司/チーフメカアニメーター:有澤 寛/美術デザイン:須江信人(ウルズハント)・伊良波理沙/美術監督:清木亜夕・若松栄司/色彩設計:菊地和子/3DCGディレクター:山崎嘉雅/撮影監督:後藤春陽/編集:丹 彩子/音響監督:明田川 仁/音楽:横山 克/製作・配給:バンダイナムコフィルムワークス",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 2025,
+    "source": "network",
+    "sha256": "709b96d4434a3715f5ac5aa11fb967fd045412973a42f8b4dd943176e1070629"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 2025,
+  "original_credit": "矢立 肇・富野由悠季",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "ミステリー",
+    "宇宙",
+    "成長・挑戦",
+    "政治・戦略"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "ミステリー"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [
+      "成長・挑戦",
+      "政治・戦略"
+    ],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇・富野由悠季",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28667"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [
+        "惑星"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28667"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28667"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "惑星"
+          ]
+        },
+        "theme": {
+          "成長・挑戦": [
+            "挑戦"
+          ],
+          "政治・戦略": [
+            "政治"
+          ]
+        },
+        "motif": {},
+        "subgenre": {
+          "ミステリー": [
+            "事件"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28667"
+    }
+  }
+}

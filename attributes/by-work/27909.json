@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "27909",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27909",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士ΖガンダムIII -星の鼓動は愛-",
+    "synopsis": "「機動戦士Ζガンダム」の劇場化第三弾。地球圏の戦乱は、エゥーゴを指揮するクワトロ(シャア)、ティターンズを我が物にしようと目論むシロッコ、ジオン軍残党アクシズのハマーンの勢力により、混迷を極めていた。一方、ついにΖガンダムの力で倒すべき相手を知るカミーユ。戦火の果てにカミーユを待ち受ける運命は!?",
+    "staff_text": "原作・脚本・絵コンテ・総監督:富野由悠季/製作:吉井孝幸/企画:内田健二/原案:矢立 肇/プロデューサー:松村圭一、久保 聡/キャラクターデザイン:安彦良和/メカニカルデザイン:大河原邦男、藤田一己/キャラクター作画監督:恩田尚之/メカニカル作画監督:仲 盛文/美術監督:甲斐政俊/デジタル色彩設計:すずきたかこ/撮影監督:木部さおり/編集:坂本久美子/スタジオ演出:松尾 衡/音楽:三枝成彰/テーマ曲:Gackt/音響監督:藤野貞義/製作協力:バンダイビジュアル/企画・製作:サンライズ/配給:松竹",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 2006,
+    "source": "network",
+    "sha256": "7723c38474702715e9f7cca03d593a7a4267ace60f717a2be1fb8413a7fdb389"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 2006,
+  "original_credit": "矢立 肇",
+  "source_origin": null,
+  "primary_genre": "ロボット・メカ",
+  "speculative_genres": [],
+  "speculative_genre_status": "needs-review",
+  "canonical_tags": [
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "スペキュレーティブ判定保留"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ロボット・メカ",
+      "ドラマ・青春",
+      "スペキュレーティブ判定保留"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "needs-review",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27909"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27909"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27909"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27909"
+    }
+  }
+}

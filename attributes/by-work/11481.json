@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "11481",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11481",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士Vガンダム",
+    "synopsis": "宇宙世紀0149年。サイド2にて建国したザンスカール帝国は地球に侵攻を開始。地球連邦はさしたる抵抗をすることもできず、民間の抵抗組織「リガ・ミリティア」だけがザンスカール帝国の「ベスパ」と戦っていた。ある日、戦闘に巻き込まれたウッソは、成り行きで「V(ヴィクトリー)ガンダム」を操縦することになり...。",
+    "staff_text": "原作:矢立 肇,富野由悠季/総監督:富野由悠季/キャラクターデザイン:逢坂浩司/メカニカルデザイン:大河原邦男,カトキハジメ,石垣純哉/音楽:千住明",
+    "official_genres": [
+      "ロボット/メカ",
+      "戦争/ミリタリー",
+      "ドラマ/青春"
+    ],
+    "production_year": 1993,
+    "source": "network",
+    "sha256": "7eb56584cd9c4e3beebb16c2f952a4adb39a2e4144c031d430c300b3e81e4d99"
+  },
+  "official_genres": [
+    "ロボット/メカ",
+    "戦争/ミリタリー",
+    "ドラマ/青春"
+  ],
+  "production_year": 1993,
+  "original_credit": "矢立 肇,富野由悠季",
+  "source_origin": null,
+  "primary_genre": "ロボット・メカ",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ロボット・メカ",
+    "SF",
+    "戦争・ミリタリー",
+    "ドラマ・青春",
+    "スペースオペラ",
+    "宇宙"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ロボット・メカ",
+      "SF",
+      "戦争・ミリタリー",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "スペースオペラ"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇,富野由悠季",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11481"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ロボット/メカ",
+        "戦争/ミリタリー",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11481"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ロボット/メカ",
+        "戦争/ミリタリー",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11481"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "宇宙"
+          ]
+        },
+        "theme": {},
+        "motif": {},
+        "subgenre": {
+          "スペースオペラ": [
+            "宇宙",
+            "帝国"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11481"
+    }
+  }
+}

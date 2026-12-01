@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "25422",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25422",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士ガンダム THE ORIGIN シャア・セイラ編I 青い瞳のキャスバル",
+    "synopsis": "1979年TV放送された、日本ロボットアニメの金字塔『機動戦士ガンダム』。そのキャラクターデザイン・アニメーションディレクターの安彦良和が手掛けた、累計発行部数1,000万部を誇る大ヒットコミックス『機動戦士ガンダム THE ORIGIN』が、ついにアニメ化!! シャア・アズナブル――のちにジオン公国軍のエースパイロット『赤い彗星』と呼ばれる男と、セイラ・マス――彼の妹の運命を決定づけた悲劇と過去とは!?",
+    "staff_text": "原作:矢立肇、富野由悠季(「機動戦士ガンダム」より)/漫画原作:安彦良和(KADOKAWA「機動戦士ガンダムTHE ORIGIN」より)/キャラクターデザイン:安彦良和、ことぶきつかさ/オリジナルメカニカルデザイン:大河原邦男/メカニカルデザイン:カトキハジメ、山根公利、明貴美加、阿久津潤一/脚本:隅沢克之/演出:江上 潔、板野一郎/総作画監督:西村博之/メカニカル総作画監督:鈴木卓也/美術監督:池田繁美、丸山由紀子/軍装装備デザイン:草彅琢仁/ディスプレイデザイン:佐山善則/SF考証:鹿野 司/色彩設計:安部なぎさ/撮影監督:葛山剛士/編集:吉武将人/音響監督:藤野貞義/音響効果:西村睦弘/音楽:服部隆之/監督:今西隆志/総監督:安彦良和/企画・製作:サンライズ",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 2015,
+    "source": "network",
+    "sha256": "07b29521ec3bfda6c31fbe41d56e42ca898885f318413e66ad4de9891f122a43"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 2015,
+  "original_credit": "矢立肇、富野由悠季(「機動戦士ガンダム」より)",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "ロボットSF"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "ロボットSF"
+    ],
+    "setting": [],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立肇、富野由悠季(「機動戦士ガンダム」より)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25422"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [
+        "ロボット"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25422"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25422"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {},
+        "motif": {
+          "ロボット・メカ": [
+            "ロボット"
+          ]
+        },
+        "subgenre": {
+          "ロボットSF": [
+            "ロボット",
+            "パイロット"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25422"
+    }
+  }
+}

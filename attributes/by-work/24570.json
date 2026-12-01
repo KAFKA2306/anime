@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "24570",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24570",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "機動戦士ガンダムNT",
+    "synopsis": "U.C.0097――。『ラプラスの箱』が、『ラプラス事変』と呼ばれた争乱の結果として世に示されて一年が経過した。だが、ニュータイプの存在とその権利に言及した『箱』=『宇宙世紀憲章』の存在が明かされても、世界の枠組みに大きな変化はなかった。一方、『ラプラス事変』において、ネオ・ジオン残党軍『袖付き』は一時的に瓦解し、活動は停滞。また、争乱における主役となった“ユニコーンガンダム”と呼ばれる2機のモビルスーツは、人智の及ばぬ能力を発揮したことで危険視され、秘密裏に封印されていた。しかし、2年前に消息不明となり、歴史から抹消されていたRX-0 ユニコーンガンダム3号機が、地球圏に再びその姿を見せる。“フェネクス”と称されるその機体を巡り、再び動き出す人々。フェネクス争奪戦には、地球連邦軍や『袖付き』だけでなく、アナハイム・エレクトロニクス社とも関連の深い大企業、ルオ商会も介入する。新たなモビルスーツ「ナラティブガンダム」を投入した彼らの真の目的とは......。",
+    "staff_text": "企画・制作:サンライズ/原作:矢立 肇・富野由悠季/監督:吉沢俊一/脚本:福井晴敏/メインキャラクター原案:高橋久美子/キャラクターデザイン:金世俊/メカニカルデザイン:カトキハジメ・小松英司/色彩設計:すずきたかこ/CGディレクター:藤江智洋/ディスプレイデザイン:佐山善則/美術監督:丸山由紀子・峯田佳実/特殊効果ディレクター:谷口久美子/撮影監督:脇 顯太朗/編集:今井大介/音響監督:木村絵理子/音楽:澤野弘之/アニメーション制作:サンライズ/配給:松竹",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "戦争/ミリタリー"
+    ],
+    "production_year": 2018,
+    "source": "network",
+    "sha256": "91215922831da92fc37ffda3e1ded12fe57cbadd234234a885c8a78288c7ab66"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "戦争/ミリタリー"
+  ],
+  "production_year": 2018,
+  "original_credit": "矢立 肇・富野由悠季",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "戦争・ミリタリー",
+    "スペースオペラ",
+    "宇宙"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "戦争・ミリタリー"
+    ],
+    "subgenre": [
+      "スペースオペラ"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇・富野由悠季",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24570"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "戦争/ミリタリー"
+      ],
+      "matched_terms": [
+        "宇宙"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24570"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "戦争/ミリタリー"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24570"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "宇宙"
+          ]
+        },
+        "theme": {},
+        "motif": {},
+        "subgenre": {
+          "スペースオペラ": [
+            "宇宙"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24570"
+    }
+  }
+}

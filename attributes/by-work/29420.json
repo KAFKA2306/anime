@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29420",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29420",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "うそ探偵トマント",
+    "synopsis": "『まっ赤なうそだ! トマトのようにね!』まっ赤に熟し、まっ赤なうそを見抜いて事件解決!それが、うそ探偵トマント!普段は「ヘタなこと言っちゃった...?」と気にしぃな性格のトマントが、やさいやくだものたちの驚きの真実を解き明かしていく。",
+    "staff_text": "原作:サンエックス・ファンワークス/作者:ウソ・ダ・マッカ/シリーズ構成・脚本:加藤陽一/監督:作田ハズム/企画プロデューサー:諏訪 道彦/アニメーション制作:ファンワークス",
+    "official_genres": [
+      "ホラー/サスペンス/推理",
+      "ショート"
+    ],
+    "production_year": 2026,
+    "source": "network",
+    "sha256": "5da79db0e58932ad49176907a4ba9562fa5eb048d358b7f30af17093ca20e186"
+  },
+  "official_genres": [
+    "ホラー/サスペンス/推理",
+    "ショート"
+  ],
+  "production_year": 2026,
+  "original_credit": "サンエックス・ファンワークス",
+  "source_origin": null,
+  "primary_genre": "ホラー・サスペンス・ミステリー",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ホラー・サスペンス・ミステリー",
+    "ショート",
+    "ミステリー",
+    "推理・謎解き"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ホラー・サスペンス・ミステリー",
+      "ショート"
+    ],
+    "subgenre": [
+      "ミステリー"
+    ],
+    "setting": [],
+    "theme": [
+      "推理・謎解き"
+    ],
+    "motif": [],
+    "format": [
+      "ショート"
+    ]
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "サンエックス・ファンワークス",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29420"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ホラー/サスペンス/推理",
+        "ショート"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29420"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ホラー/サスペンス/推理",
+        "ショート"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29420"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "推理・謎解き": [
+            "探偵"
+          ]
+        },
+        "motif": {},
+        "subgenre": {
+          "ミステリー": [
+            "探偵",
+            "事件"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29420"
+    }
+  }
+}

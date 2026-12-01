@@ -1,0 +1,89 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29395",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29395",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ファースト・ライト",
+    "synopsis": "少年テトはベッドに乗って学校に行き、孤独な灯台守はカモメにモーニングを頼む。様々な人々が想像で明日に夢を見る中、逃れたいための想像に現実の厳しい波が打ち寄せ、少年テトは暗闇へと迷い込んでいく。",
+    "staff_text": "監督:古山 俊輔/エグゼクティブプロデューサー:野間 省伸/プロデューサー:湯田 圭一・渡辺 新之介/CGディレクター:久目 健人/CGデザイナー:小栗 裕樹・三輪 映/美術監督:Virginia Cortiana/音響監督:本山 哲/音楽:佐藤 直紀/撮影監督:坂田 羊一",
+    "official_genres": [
+      "ドラマ/青春"
+    ],
+    "production_year": 2025,
+    "source": "network",
+    "sha256": "aaed7900527e312a73f96fcb387e685e4771c34a96af7826655a87ea40b19734"
+  },
+  "official_genres": [
+    "ドラマ/青春"
+  ],
+  "production_year": 2025,
+  "original_credit": null,
+  "source_origin": null,
+  "primary_genre": "ドラマ・青春",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ドラマ・青春",
+    "学園"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [
+      "学園"
+    ],
+    "theme": [],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29395"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29395"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29395"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "学園": [
+            "学校"
+          ]
+        },
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29395"
+    }
+  }
+}

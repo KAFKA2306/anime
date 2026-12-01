@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29427",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "王様ランキング 勇気の宝箱",
+    "synopsis": "耳が聞こえず、話すことができない非力な王子・ボッジと、その親友・カゲの冒険を描いたTVアニメ「王様ランキング」。そして本作「王様ランキング 勇気の宝箱」では、ボッジやカゲ、彼らの周りに集いし仲間たちの、知られざる“勇気の物語”が描かれる。",
+    "staff_text": "原作:十日草輔 『王様ランキング』(ビームコミックス/KADOKAWA刊)/監督:八田洋介/シリーズ構成:岸本 卓/キャラクターデザイン・総作画監督:野崎あつこ/サブキャラクターデザイン・総作画監督:村田 理/チーフ演出:渕上 真/美術監督:金子雄司/美術設定:藤井一志/色彩設計:橋本 賢/撮影監督:上田程之/編集:廣瀬清志/音楽:MAYUKO/音響監督:えびなやすのり/音響効果:緒方康恭/アニメーションプロデューサー:岡田麻衣子/アニメーション制作:WIT STUDIO",
+    "official_genres": [
+      "SF/ファンタジー"
+    ],
+    "production_year": 2023,
+    "source": "network",
+    "sha256": "4750f3f6201b758976712c79a2fb429814859e5bc1826a09eea6424b3e506583"
+  },
+  "official_genres": [
+    "SF/ファンタジー"
+  ],
+  "production_year": 2023,
+  "original_credit": "十日草輔 『王様ランキング』(ビームコミックス",
+  "source_origin": "漫画",
+  "primary_genre": "ファンタジー",
+  "speculative_genres": [
+    "ファンタジー"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "ファンタジー",
+    "友情・仲間",
+    "旅・冒険"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "ファンタジー"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "友情・仲間",
+      "旅・冒険"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "コミックス",
+        "コミック"
+      ],
+      "evidence_text": "十日草輔 『王様ランキング』(ビームコミックス",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427"
+    },
+    "primary_genre": {
+      "rule_id": "genre.fantasy-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー"
+      ],
+      "matched_terms": [
+        "王子"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "友情・仲間": [
+            "仲間"
+          ],
+          "旅・冒険": [
+            "冒険"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427"
+    }
+  }
+}

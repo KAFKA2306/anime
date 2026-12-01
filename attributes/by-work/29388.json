@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29388",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29388",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "異世界の沙汰は社畜次第 OVA",
+    "synopsis": "誠一郎がアレシュの屋敷に引っ越してから5日後。誠一郎を買い物に連れ出したアレシュは、貴族街の家具店を訪れるが、「庶民には気後れする」という誠一郎の言葉を受け、平民街へ向かう。魔導具店での買い物のおまけとしてもらった用途不明の魔導具の形状から、ふと日本にあった万華鏡を思い出した誠一郎は......。",
+    "staff_text": "原作:八月 八(KADOKAWA刊)/原作イラスト:大橋キッカ/監督:石平信司/助監督:山田 晃/シリーズ構成:中村能子/キャラクターデザイン:藤井まき/美術監督:黛 昌樹/色彩設計:桂木今里/撮影監督:下崎 昭/編集:白石あかね/音響監督:はたしょう二/音響効果:出雲範子/録音:鶴巻慶典/音響制作:サウンドチーム・ドンファン/音楽:大橋 恵/音楽制作:日本コロムビア/アニメーション制作:スタジオディーン/製作:「異世界の沙汰は社畜次第」製作委員会",
+    "official_genres": [
+      "SF/ファンタジー",
+      "恋愛/ラブコメ"
+    ],
+    "production_year": 2026,
+    "source": "network",
+    "sha256": "162fb2577aee46db9ddc5b552ebafc8622e5aebf80302186e06f674bb48dd807"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "恋愛/ラブコメ"
+  ],
+  "production_year": 2026,
+  "original_credit": "八月 八(KADOKAWA刊)",
+  "source_origin": null,
+  "primary_genre": "異世界・ハイファンタジー",
+  "speculative_genres": [
+    "ファンタジー"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "異世界・ハイファンタジー",
+    "ファンタジー",
+    "恋愛・ラブコメ",
+    "異世界ファンタジー",
+    "異世界",
+    "魔法"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "異世界・ハイファンタジー",
+      "ファンタジー",
+      "恋愛・ラブコメ"
+    ],
+    "subgenre": [
+      "異世界ファンタジー"
+    ],
+    "setting": [
+      "異世界"
+    ],
+    "theme": [],
+    "motif": [
+      "魔法"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "八月 八(KADOKAWA刊)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29388"
+    },
+    "primary_genre": {
+      "rule_id": "genre.fantasy-plus-explicit-world-signal",
+      "official_genres": [
+        "SF/ファンタジー",
+        "恋愛/ラブコメ"
+      ],
+      "matched_terms": [
+        "魔導",
+        "異世界"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29388"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "恋愛/ラブコメ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29388"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "異世界": [
+            "異世界"
+          ]
+        },
+        "theme": {},
+        "motif": {
+          "魔法": [
+            "魔導"
+          ]
+        },
+        "subgenre": {
+          "異世界ファンタジー": [
+            "異世界"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29388"
+    }
+  }
+}

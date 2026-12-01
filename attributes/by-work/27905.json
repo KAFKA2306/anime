@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "27905",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27905",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "劇場版 機動戦士ガンダムII 哀・戦士編",
+    "synopsis": "「機動戦士ガンダム」の劇場用3部作第2弾。TV版の第16~31話前半までを再編集している。戦場での敗北が死であることを教えたランバ・ラル。アムロを救うために命を落としたリュウ・ホセイ。アムロが淡い恋心を抱き、ホワイトベースを護って散ったマチルダ中尉。彼らとの別れと哀しみが、アムロを成長させてゆく。",
+    "staff_text": "原作:矢立 肇、富野喜幸/総監督:富野喜幸/キャラクターデザイン:安彦良和(アニメーションディレクター)/メカニカルデザイン:大河原邦男/音楽:渡辺岳夫、松山祐士",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 1981,
+    "source": "network",
+    "sha256": "cfb691b384e042613c910375a54420412a77f1c2bd207f2a563cb8465299a680"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 1981,
+  "original_credit": "矢立 肇、富野喜幸",
+  "source_origin": null,
+  "primary_genre": "ロボット・メカ",
+  "speculative_genres": [],
+  "speculative_genre_status": "needs-review",
+  "canonical_tags": [
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "スペキュレーティブ判定保留",
+    "成長・挑戦",
+    "恋愛",
+    "戦争"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ロボット・メカ",
+      "ドラマ・青春",
+      "スペキュレーティブ判定保留"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "成長・挑戦",
+      "恋愛",
+      "戦争"
+    ],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "needs-review",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇、富野喜幸",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27905"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27905"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27905"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "成長・挑戦": [
+            "成長"
+          ],
+          "恋愛": [
+            "恋心"
+          ],
+          "戦争": [
+            "戦場"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27905"
+    }
+  }
+}

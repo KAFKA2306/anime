@@ -1,0 +1,87 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29447",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447",
+  "attribute_fetched_at": "2026-12-01T09:32:40.714Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ザ・ファブル",
+    "synopsis": "最強の天才殺し屋...でも殺してはいけない!?幼少期から殺し屋としての英才教育を受け、どんな敵も6秒以内に鮮やかに葬り去る、無敵の殺しの天才・通称“ファブル”。ある日、組織のボスから「1年間誰も殺してはならない」という突然の指令を受けた彼は、人殺しをしない全く新しい生活を送ることになる。佐藤明と名乗り、プロとして初めて過ごす普通の生活。しかし、平穏な日常の中に蠢く、不穏な空気が明を放っては置かない...。果たして、この最大にして至難のミッションを遂行することはできるのか!?寓話と呼ばれし無敵の殺し屋“ファブル”のカッコよく、滑稽で、そして少し風変わりな1年間の殺し屋休業生活が始まる!",
+    "staff_text": "原作:南 勝久『ザ・ファブル』(講談社「ヤングマガジン」掲載)/監督:髙橋良輔/シリーズ構成:高島雄哉/脚本:高島雄哉 森田眞由美/キャラクターデザイン:大下久馬 長谷川早紀/音響監督:浦上靖之/音楽:福廣秀一朗/音響制作:オーディオ・プランニングユー/アニメーション制作:手塚プロダクション",
+    "official_genres": [
+      "ドラマ/青春"
+    ],
+    "production_year": 2024,
+    "source": "network",
+    "sha256": "c110e61953dd6673b269814b3cae05ef1db4da7ac01febd4f43789a313164290"
+  },
+  "official_genres": [
+    "ドラマ/青春"
+  ],
+  "production_year": 2024,
+  "original_credit": "南 勝久『ザ・ファブル』(講談社「ヤングマガジン」掲載)",
+  "source_origin": "漫画",
+  "primary_genre": "ドラマ・青春",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ドラマ・青春"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "verified",
+    "ontology_facets": "verified"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "マガジン",
+        "ヤングマガジン"
+      ],
+      "evidence_text": "南 勝久『ザ・ファブル』(講談社「ヤングマガジン」掲載)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447"
+    }
+  }
+}
