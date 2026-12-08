@@ -1,0 +1,93 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29520",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29520",
+  "attribute_fetched_at": "2026-12-08T06:54:33.125Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "大室家 dear friends",
+    "synopsis": "その日の大室家は、いつになく緊張感に包まれていた。「やだし。だったらもう――姉妹、やめるし」と花子が怒りをにじませると、その言葉を聞いて櫻子は思わず泣きそうになる。「そんなに、そんなに...私のお下がりのパーカーがいやか!?」。ケンカの原因は、櫻子が花子にあげようとした“巨大なニワトリ”柄のパーカーだ。それを見ている撫子にいたってはいつもと変わらないクールな表情。櫻子にパーカーを当てられそうになると華麗に身をかわす2人。誰ももらってくれないパーカーの長所を必死にアピールする櫻子だが、温かいこと以外の良さが見つからない。しまいには2人に、「そのパーカー、失敗したね?」「確かに着てるの1回も見たことないし」と図星を突かれてしまう。あきれる撫子と花子、1人うろたえる櫻子。おそらく今日も大室家は平和である。",
+    "staff_text": "原作:なもり(コミック百合姫/一迅社刊)/監督・コンテ:龍輪直征/助監督:岩崎安利/シリーズ構成・脚本:横谷昌宏/キャラクターデザイン・総作画監督:植田和幸/美術監督:緒続 学/色彩設計:小松亜理沙/撮影監督:浅川茂輝/編集:瀧川三智/音響監督:ひらさわひさよし/音響制作:ハヤブサフィルム/音楽:白戸佑輔/音楽制作:ランティス/アニメーション制作:パッショーネ×スタジオリングス/製作:「大室家」製作委員会/配給:ショウゲート",
+    "official_genres": [
+      "コメディ/ギャグ"
+    ],
+    "production_year": 2024,
+    "source": "network",
+    "sha256": "84927e17e6e44544be4b2422aba232e840496d5fe836175263a47832f278ead1"
+  },
+  "official_genres": [
+    "コメディ/ギャグ"
+  ],
+  "production_year": 2024,
+  "original_credit": "なもり(コミック百合姫",
+  "source_origin": "漫画",
+  "primary_genre": "コメディ・ギャグ",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "コメディ・ギャグ",
+    "家族"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "コメディ・ギャグ"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "家族"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "コミック"
+      ],
+      "evidence_text": "なもり(コミック百合姫",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29520"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "コメディ/ギャグ"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29520"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "コメディ/ギャグ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29520"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "家族": [
+            "姉妹"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29520"
+    }
+  }
+}

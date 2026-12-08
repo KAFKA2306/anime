@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29391",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29391",
+  "attribute_fetched_at": "2026-12-08T06:54:33.125Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "劇場版 カードキャプターさくら",
+    "synopsis": "さくらはある日、家の近くの商店街の福引きで、なんと特賞の香港旅行を当ててしまった!さくらにとっては初めての海外旅行。もちろんケロちゃんも一緒に行けるとおおはしゃぎ。ちょうどその時期は出張で行けないお父さんに代わって、兄の桃矢がさくらの保護者として同行することになった。さらに親友の知世ちゃん、あこがれの雪兎さんも参加して、楽しい香港旅行に出発。さくらたち一行を迎えたのは、華やかな香港の町並み。次々と目に入る初めての光景にはしゃぎまわるさくらであったが、しかしそのそばには必ず不思議な小鳥が...。そして夜、さくらは不思議な夢を見た。水がたたえられた空間に静かにたなびく白い布。その先には不思議な魔導士の姿が...。この旅行は仕組まれたものなのか?古より続く魔都・香港を舞台に、カードキャプターさくら最大のピンチが訪れる!!",
+    "staff_text": "原作:CLAMP(講談社「なかよし」連載)/監督:浅香守生/キャラクターデザイン:高橋久美子/脚本:大川七瀬/ゲストキャラクターデザイン原案&コスチュームデザイン:CLAMP/美術監督:針生勝文/撮影監督:白井久男/音楽:根岸貴幸/音響監督:三間雅文/制作:マッドハウス 他",
+    "official_genres": [
+      "アクション/バトル",
+      "恋愛/ラブコメ"
+    ],
+    "production_year": 1999,
+    "source": "network",
+    "sha256": "571554b11eb4e470adb8b490c1ec4845daccbdfd4f71651bfc189a707d61cf8b"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "恋愛/ラブコメ"
+  ],
+  "production_year": 1999,
+  "original_credit": "CLAMP(講談社「なかよし」連載)",
+  "source_origin": null,
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [
+    "ファンタジー"
+  ],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ファンタジー",
+    "恋愛・ラブコメ",
+    "旅・冒険",
+    "魔法"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "バトル・アクション",
+      "ファンタジー",
+      "恋愛・ラブコメ"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "旅・冒険"
+    ],
+    "motif": [
+      "魔法"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "CLAMP(講談社「なかよし」連載)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29391"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "恋愛/ラブコメ"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29391"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "恋愛/ラブコメ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29391"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "旅・冒険": [
+            "旅"
+          ]
+        },
+        "motif": {
+          "魔法": [
+            "魔導"
+          ]
+        },
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29391"
+    }
+  }
+}

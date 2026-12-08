@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29424",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424",
+  "attribute_fetched_at": "2026-12-08T06:54:33.125Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "Rio RainbowGate!",
+    "synopsis": "『ハワードリゾート』......そこは巨万の富を手に入れるため、世界中の人々が集うエンタテインメントリゾートホテルだ。そのカジノに、「勝利の女神」との呼び声高い美少女カジノディーラーがいた。彼女の名は、リオ・ロリンズ。リオは偉大なディーラーである母に近づく為、伝説のカード『ゲート』の収集に挑戦する。13枚のゲート全てをゲットした者には、トップディーラーの称号であるMVCD(=Most Valuable Casino Dealer)が贈られるのだ。広大なリゾートを舞台に、ライバルディーラー達との息をもつかせぬエキサイトバトルが展開する!さらに「超絶ギャグ?」あり、「マジで?」なナミダありのストーリーに、キュートでセクシーな美少女達が弾けまくる!み~んな「リオにおまかせ!」で、あなたにも幸運(ラッキー)をおくっちゃいます♡",
+    "staff_text": "監督:加戸誉夫/シリーズ構成:関島眞頼/キャラクターデザイン:志村 久/原作:コーエーテクモウェーブ/アニメーション制作:XEBEC/製作:ハワードリゾート開発グループ",
+    "official_genres": [
+      "アクション/バトル",
+      "SF/ファンタジー"
+    ],
+    "production_year": 2011,
+    "source": "network",
+    "sha256": "49592a27160499d3006a1f6dd6cd65fbeebb409e32575c211cb02ab30ae4e2d9"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "SF/ファンタジー"
+  ],
+  "production_year": 2011,
+  "original_credit": "コーエーテクモウェーブ",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "バトル・アクション",
+    "成長・挑戦",
+    "人工知能"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "バトル・アクション"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "成長・挑戦"
+    ],
+    "motif": [
+      "人工知能"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "コーエーテクモウェーブ",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "アクション/バトル",
+        "SF/ファンタジー"
+      ],
+      "matched_terms": [
+        "AI"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "SF/ファンタジー"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "成長・挑戦": [
+            "挑戦"
+          ]
+        },
+        "motif": {
+          "人工知能": [
+            "AI"
+          ]
+        },
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424"
+    }
+  }
+}
