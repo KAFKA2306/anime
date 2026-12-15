@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "28899",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28899",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "美人な妹と、私 (ショートアニメ)",
+    "synopsis": "「私の妹かーわーいーいぃ」「お姉様素敵っっ!」母の偏愛と戦う、相思相愛の姉妹の反撃劇!「我が伯爵家は、妹のアデラインが婿を取って継ぎます」美しい妹を溺愛し、外見地味で平凡な姉である私を蔑ろにする母と、家庭に無関心な父。そして周りの人間からも常に妹と比べられて成長してきた私がグレなかったのは、ひとえに妹のおかげだった......?歪な家族の中で育ってきた二人が支え合い、自分達の望む人生を切り拓くためにある計画を考えて......?",
+    "staff_text": "原作:ながさわさとる|ユウキ/制作:株式会社ハーパーコリンズ・ジャパン",
+    "official_genres": [
+      "ショート",
+      "ドラマ/青春"
+    ],
+    "production_year": 2026,
+    "source": "network",
+    "sha256": "299917c104c806ffa30862a828fe9efec0e830ea5a14918b8ce0b229f7a96a30"
+  },
+  "official_genres": [
+    "ショート",
+    "ドラマ/青春"
+  ],
+  "production_year": 2026,
+  "original_credit": "ながさわさとる|ユウキ",
+  "source_origin": null,
+  "primary_genre": "ショート",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ショート",
+    "ドラマ・青春",
+    "成長・挑戦",
+    "家族"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "ショート",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "成長・挑戦",
+      "家族"
+    ],
+    "motif": [],
+    "format": [
+      "ショート"
+    ]
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "ながさわさとる|ユウキ",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28899"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ショート",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28899"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ショート",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28899"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "成長・挑戦": [
+            "成長"
+          ],
+          "家族": [
+            "家族",
+            "姉妹"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28899"
+    }
+  }
+}

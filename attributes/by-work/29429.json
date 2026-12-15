@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29429",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29429",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "生徒会役員共(パッケージ版)",
+    "synopsis": "舞台は、少子化の影響で女子高から共学となった私立桜才学園高等部。その男女比は28:524.圧倒的な女子高生天国の中、津田タカトシはひょんなことから生徒会副会長に就任する。彼は作中登場キャラの中でも、ゴクゴク普通な一般・常識人。堅いイメージの生徒会。だがそこは、想像を遥かに絶するメンバーがいた...",
+    "staff_text": "原作:氏家ト全(講談社 週刊少年マガジン連載)/監督:金澤洪充/シリーズ構成:中村誠/キャラクターデザイン・総作画監督:古田 誠/美術監督:野村正信(美峰)/色彩設定:小松さくら/音響監督:髙橋秀雄/音響制作:ドリームフォース/音楽:森悠也/音楽制作:スターチャイルドレコード/アニメーション制作:GoHands/製作 桜才学園生徒会室",
+    "official_genres": [
+      "恋愛/ラブコメ",
+      "コメディ/ギャグ"
+    ],
+    "production_year": 2010,
+    "source": "network",
+    "sha256": "ec9251ce1be172f9c13afd0f0935cad7fdbc43acdb8eb41b8329a3d899492519"
+  },
+  "official_genres": [
+    "恋愛/ラブコメ",
+    "コメディ/ギャグ"
+  ],
+  "production_year": 2010,
+  "original_credit": "氏家ト全(講談社 週刊少年マガジン連載)",
+  "source_origin": "漫画",
+  "primary_genre": "恋愛・ラブコメ",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "恋愛・ラブコメ",
+    "コメディ・ギャグ",
+    "学園"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "恋愛・ラブコメ",
+      "コメディ・ギャグ"
+    ],
+    "subgenre": [],
+    "setting": [
+      "学園"
+    ],
+    "theme": [],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "週刊少年",
+        "マガジン"
+      ],
+      "evidence_text": "氏家ト全(講談社 週刊少年マガジン連載)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29429"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "恋愛/ラブコメ",
+        "コメディ/ギャグ"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29429"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "恋愛/ラブコメ",
+        "コメディ/ギャグ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29429"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "学園": [
+            "学園"
+          ]
+        },
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29429"
+    }
+  }
+}

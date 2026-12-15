@@ -1,0 +1,86 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29455",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "劇場版「僕の心のヤバイやつ」",
+    "synopsis": "重度の中二病な陰キャ男子・市川京太郎が心を奪われたのは、天真爛漫な美少女・山田杏奈。不器用で臆病な市川が、初めての“好き”に翻弄されながらも必死に踏み出す姿は、数えきれない共感と応援を生み、人々の心を掴んだ。そして物語は劇場で新たな輝きを放つ。市川視点でTVアニメシリーズを再編集し、心に潜む想いに深く寄り添い、その揺れを濃密に映し出す。震えながらもしぼり出す勇気の尊さをスクリーンに鮮烈に刻みつける。さらに、TVでは描かれなかった第2期のその後――“姉・香菜のライブシーン”や、“山田との特別な瞬間”も完全新作映像化。",
+    "staff_text": "原作:桜井のりお(秋田書店「チャンピオンクロス」連載)/総監督:赤城博昭/監督:陳達理/脚本:花田十輝/キャラクターデザイン:勝又聖人/色彩設計:柳澤久美子/美術監督:黛昌樹/CG ディレクター:入川慶也/撮影監督:峰岸健太郎 竹沢裕一/編集:肥田文/音響制作:ビットグルーヴプロモーション/音響監督:小沼則義/音楽:牛尾憲輔/制作:シンエイ動画/配給:東映、エイベックス・ピクチャーズ",
+    "official_genres": [
+      "恋愛/ラブコメ"
+    ],
+    "production_year": 2026,
+    "source": "network",
+    "sha256": "005a6c4375a6bda850181f455e0aa6fdaab2be67d7912f8a717cfcc44f0ac676"
+  },
+  "official_genres": [
+    "恋愛/ラブコメ"
+  ],
+  "production_year": 2026,
+  "original_credit": "桜井のりお(秋田書店「チャンピオンクロス」連載)",
+  "source_origin": "漫画",
+  "primary_genre": "恋愛・ラブコメ",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "恋愛・ラブコメ"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "恋愛・ラブコメ"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "verified",
+    "ontology_facets": "verified"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "チャンピオン"
+      ],
+      "evidence_text": "桜井のりお(秋田書店「チャンピオンクロス」連載)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "恋愛/ラブコメ"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "恋愛/ラブコメ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455"
+    }
+  }
+}

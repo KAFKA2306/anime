@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "22237",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22237",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "無敵鋼人ダイターン3",
+    "synopsis": "時は近未来...。火星を手中に収めたサイボーグ「メガノイド」の最高指導者ドン・ザウサーが地球の占領と全人類のメガイノイド化をもくろんでいた。その野望を打ち砕かんと、敢然と立ち向かうヒーローがいた。その名は波嵐万丈。彼は巨大ロボット・ダイターン3に乗り込み、宇宙と地球の平和を守るためドン・ザウサーに立ち向かう!",
+    "staff_text": "原作:矢立 肇、富野喜幸(現:富野由悠季)/監督:富野喜幸(現:富野由悠季)/キャラクターデザイン:塩山紀生、小国一和/メカニカルデザイン:大河原邦男/音楽:渡辺岳夫、松山ユウ(旧字体の「示右」)士",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ"
+    ],
+    "production_year": 1978,
+    "source": "network",
+    "sha256": "8b3bb7fd1cd24d412e0bf8dbe4061046953c82706bd6853f973c840dfec8c4bb"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ"
+  ],
+  "production_year": 1978,
+  "original_credit": "矢立 肇、富野喜幸(現:富野由悠季)",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "スペースオペラ",
+    "ロボットSF",
+    "宇宙",
+    "近未来"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ"
+    ],
+    "subgenre": [
+      "スペースオペラ",
+      "ロボットSF"
+    ],
+    "setting": [
+      "宇宙",
+      "近未来"
+    ],
+    "theme": [],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇、富野喜幸(現:富野由悠季)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22237"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ"
+      ],
+      "matched_terms": [
+        "宇宙",
+        "サイボーグ",
+        "ロボット",
+        "未来",
+        "近未来"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22237"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22237"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "宇宙"
+          ],
+          "近未来": [
+            "近未来"
+          ]
+        },
+        "theme": {},
+        "motif": {
+          "ロボット・メカ": [
+            "ロボット"
+          ]
+        },
+        "subgenre": {
+          "スペースオペラ": [
+            "宇宙"
+          ],
+          "ロボットSF": [
+            "ロボット"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22237"
+    }
+  }
+}

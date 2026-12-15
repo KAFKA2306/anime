@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "21292",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "美味しんぼ【デジタルリマスター版】",
+    "synopsis": "東西新聞文化部の記者である山岡士郎と栗田ゆう子は、同社創立100周年記念事業として「究極のメニュー」作りに取り組むことになった。しかし、ライバル紙の帝都新聞が、美食倶楽部を主宰する海原雄山の監修により「至高のメニュー」という企画を立ち上げた。ここに「究極」対「至高」の、海原雄山と山岡士郎の間で繰り広げられる、料理を通じた親子対決が始まる!!",
+    "staff_text": "原作:雁屋哲・花咲アキラ(小学館ビッグコミックスピリッツ連載)/監督:竹内啓雄/脚本:田波靖男、山崎晴哉、中西隆三/演出:遠藤徹哉、谷田部勝義、松園公/キャラクターデザイン:河南正昭/タイトルデザイン:ベイブリッジ・スタジオ/美術監督:古谷彰/撮影監督:斎藤秋男/音響監督:浦上靖夫/音楽:大谷和夫/制作:日本テレビ / シンエイ動画",
+    "official_genres": [
+      "ドラマ/青春"
+    ],
+    "production_year": 1988,
+    "source": "network",
+    "sha256": "22daa533f9c059de84f551f5803289d5d202e52888eb40e798f97db3d2e51db8"
+  },
+  "official_genres": [
+    "ドラマ/青春"
+  ],
+  "production_year": 1988,
+  "original_credit": "雁屋哲・花咲アキラ(小学館ビッグコミックスピリッツ連載)",
+  "source_origin": "漫画",
+  "primary_genre": "ドラマ・青春",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "ドラマ・青春",
+    "家族",
+    "料理・グルメ"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "家族",
+      "料理・グルメ"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "コミックス",
+        "コミック",
+        "ビッグコミック"
+      ],
+      "evidence_text": "雁屋哲・花咲アキラ(小学館ビッグコミックスピリッツ連載)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "家族": [
+            "親子"
+          ],
+          "料理・グルメ": [
+            "料理"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292"
+    }
+  }
+}

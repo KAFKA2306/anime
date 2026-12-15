@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29480",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29480",
+  "attribute_fetched_at": "2026-12-15T15:08:23.704Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "銀河漂流バイファム 集まった13人",
+    "synopsis": "ファンに向けた同窓会的趣向のTVシリーズ総集編第2弾。ククト星に残ったはずのカチュアとジミーが、地球にやってきた。他の子どもたちとともにビデオを観るためだったが、何故か全員成長した姿で、ロディやバーツなどは老人になっていた。しかし、そんなことを気にすることもなく、彼らの旅を記録したビデオの後半の上映がはじまり、さらに盛り上がるロディたちだったが...。",
+    "staff_text": "製作:伊藤昌典/企画:山浦栄二/原案:矢立 肇、富野由悠季/原作:神田武幸、星山博之/ダイアローグライター:星山博之、平野靖士/キャラクターデザイン:芦田豊雄/メカニカルデザイン:大河原邦男/音楽:渡辺俊幸/構成・演出:三浦将則/監督:神田武幸",
+    "official_genres": [
+      "SF/ファンタジー",
+      "ロボット/メカ",
+      "ドラマ/青春"
+    ],
+    "production_year": 1984,
+    "source": "network",
+    "sha256": "6ffca0b33422570406a2b6a6aa439a2254e3b2730209ef77e781757d85f55c59"
+  },
+  "official_genres": [
+    "SF/ファンタジー",
+    "ロボット/メカ",
+    "ドラマ/青春"
+  ],
+  "production_year": 1984,
+  "original_credit": "矢立 肇、富野由悠季",
+  "source_origin": null,
+  "primary_genre": "SF",
+  "speculative_genres": [
+    "SF"
+  ],
+  "speculative_genre_status": "classified",
+  "canonical_tags": [
+    "SF",
+    "ロボット・メカ",
+    "ドラマ・青春",
+    "スペースオペラ",
+    "宇宙",
+    "成長・挑戦",
+    "旅・冒険"
+  ],
+  "ontology_facets": {
+    "source": [],
+    "genre": [
+      "SF",
+      "ロボット・メカ",
+      "ドラマ・青春"
+    ],
+    "subgenre": [
+      "スペースオペラ"
+    ],
+    "setting": [
+      "宇宙"
+    ],
+    "theme": [
+      "成長・挑戦",
+      "旅・冒険"
+    ],
+    "motif": [
+      "ロボット・メカ"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "unknown",
+    "primary_genre": "derived",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.unclassified-credit",
+      "matched_terms": [],
+      "evidence_text": "矢立 肇、富野由悠季",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29480"
+    },
+    "primary_genre": {
+      "rule_id": "genre.sf-signal-dominant",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [
+        "銀河"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29480"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "SF/ファンタジー",
+        "ロボット/メカ",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29480"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {
+          "宇宙": [
+            "銀河"
+          ]
+        },
+        "theme": {
+          "成長・挑戦": [
+            "成長"
+          ],
+          "旅・冒険": [
+            "旅"
+          ]
+        },
+        "motif": {},
+        "subgenre": {
+          "スペースオペラ": [
+            "銀河"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29480"
+    }
+  }
+}
