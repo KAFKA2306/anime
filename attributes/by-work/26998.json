@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "26998",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26998",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ONE PIECE FILM Z",
+    "synopsis": "“偉大なる航路”後半の海、“新世界”のある島に不気味なマークを掲げた一行が、乗り込んできた。首謀者は、元海軍大将・ゼット。“NEO海軍”を名乗る彼らの目的は、古代兵器にも匹敵すると言われる巨大なエネルギーを持つ鉱物・ダイナ岩を盗み出すこと。部下のアイン・ビンズと共に、ダイナ岩の奪取に成功した時、“全海賊抹殺”を企むゼットの“新世界”を揺るがす壮大な計画が動き出す...。一方、“新世界”を快調に突き進む“麦わらの一味”。そこへ突如として現れたのは、右腕に大型の武器を装着し、傷だらけで漂っていたゼットであった。その異形の武器を警戒しつつも、ルフィたちはゼットを介抱する。しかし、意識を取り戻したゼットはルフィたちが海賊だと分かると、有無を言わさず襲い掛かってきた。迎え撃つルフィたちだが、その海賊への憎しみが込められた迷い無き猛攻を前に圧倒的に打ちのめされ、サニー号は半壊。仲間は敵の能力に侵されてしまう。そんな中、更に襲い掛かる海軍本部の“正義”。そして、海軍を離れながらも、ひそかに一味の動向を追う青キジ。次々と迫る強大な力を前にしても決して立ち止まらぬルフィたちは、やがて“新世界”の運命を賭けた戦いへと臨む!今、史上かつてない死闘が繰り広げられようとしていた――。",
+    "staff_text": "原作・総合プロデューサー:尾田栄一郎(集英社 週刊『少年ジャンプ』連載)/監督:長峯達也/脚本:鈴木おさむ",
+    "official_genres": [
+      "アクション/バトル",
+      "ドラマ/青春"
+    ],
+    "production_year": 2012,
+    "source": "network",
+    "sha256": "be1061deec68df4e3c16767b3bee86f495615449d939f639dd5595638f51b97c"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "ドラマ/青春"
+  ],
+  "production_year": 2012,
+  "original_credit": null,
+  "source_origin": "漫画",
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ドラマ・青春",
+    "友情・仲間",
+    "軍事"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "バトル・アクション",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "友情・仲間"
+    ],
+    "motif": [
+      "軍事"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "少年ジャンプ"
+      ],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26998"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26998"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26998"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "友情・仲間": [
+            "仲間"
+          ]
+        },
+        "motif": {
+          "軍事": [
+            "兵器"
+          ]
+        },
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26998"
+    }
+  }
+}

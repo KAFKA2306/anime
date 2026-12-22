@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "26999",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26999",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ONE PIECE FILM GOLD",
+    "synopsis": "新世界の“怪物”が動き出す!!!物語の舞台は、世界中の名立たる海賊、海兵、大富豪たちが集う、世界最大のエンターテインメントシティ“グラン・テゾーロ”。そこでルフィたちの前に現れたのは、金の力で世界政府ですら容易く動かし、天竜人をも懐柔する絶対的な権力を持つ“黄金帝”ギルド・テゾーロ。豪華絢爛な街の裏ではテゾーロによる圧倒的な支配が渦巻き、ルフィたちはなすすべもなく街の非情なルールに飲み込まれていく。そんな中、テゾーロから天竜人への「史上最高額の天上金」の存在が明らかとなり、その支配力は世界を揺るがすほどの暴走をはじめていた。遂に動き出した新世界の“怪物”に、ざわめきはじめる世界政府、そして革命軍――。「自由とは、支配とは」この海を制するための答えを求め、ルフィたちの信念を懸けた闘いが幕を開けようとしていた。",
+    "staff_text": "原作・総合プロデューサー:尾田栄一郎(集英社 週刊「少年ジャンプ」連載)/脚本:黒岩 勉(映画『謎解きはディナーのあとで』『LIAR GAME』シリーズ)/監督:宮元宏彰(TVアニメ「ONE PIECE」三代目総監督)",
+    "official_genres": [
+      "アクション/バトル",
+      "ドラマ/青春"
+    ],
+    "production_year": 2016,
+    "source": "network",
+    "sha256": "2df8bb7139d38d78ac8b9f1d748e71be9cd8580216f7b9a9885e1c2d40fb52fd"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "ドラマ/青春"
+  ],
+  "production_year": 2016,
+  "original_credit": null,
+  "source_origin": "漫画",
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [
+    "ファンタジー"
+  ],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ファンタジー",
+    "ドラマ・青春"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "バトル・アクション",
+      "ファンタジー",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "verified",
+    "ontology_facets": "verified"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "少年ジャンプ"
+      ],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26999"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26999"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26999"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {},
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26999"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "26997",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26997",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ONE PIECE FILM STRONG WORLD",
+    "synopsis": "“東の海”壊滅!?突然のニュースにルフィたちは冒険を中断し“東の海”に戻ろうとするが、その時、上空から謎の海賊船が現れた。恐るべき悪魔の実の能力者で伝説の海賊の“金獅子のシキ”だ!彼はナミを連れ去り、ルフィたち全員を空から地上へ振り落としてしまう!バラバラになったルフィたちが辿り着いた先は、見た事もない凶暴な生物たちが、弱肉強食の戦いを繰り広げる、空飛ぶ島々だった―!いったい、麦わらの一味に何が起こったのか!?シキの恐るべき野望とは何なのか!!?ルフィたちの運命を賭けた冒険が、今始まる―!!!",
+    "staff_text": "原作・映画ストーリーコスチューム&クリーチャーデザイン・製作総指揮:尾田栄一郎(集英社 週刊『少年ジャンプ』連載)/監督:境宗久/脚本:上坂浩彦",
+    "official_genres": [
+      "アクション/バトル",
+      "ドラマ/青春"
+    ],
+    "production_year": 2009,
+    "source": "network",
+    "sha256": "44d38c260deb92fc007a8ec04fe2fdab13c9dbbdc1932fd40f73a7508ba64b9e"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "ドラマ/青春"
+  ],
+  "production_year": 2009,
+  "original_credit": null,
+  "source_origin": "漫画",
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [
+    "ファンタジー"
+  ],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ファンタジー",
+    "ドラマ・青春",
+    "旅・冒険"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "バトル・アクション",
+      "ファンタジー",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "旅・冒険"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "少年ジャンプ"
+      ],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26997"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26997"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26997"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "旅・冒険": [
+            "冒険"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26997"
+    }
+  }
+}

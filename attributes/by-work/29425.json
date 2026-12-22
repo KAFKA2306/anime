@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29425",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29425",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "風都探偵 仮面ライダースカルの肖像",
+    "synopsis": "風の街・風都でガイアメモリの力を使う怪人・ドーパントが暗躍し始めた頃。若き翔太郎は荘吉の探偵助手となり、半熟と呼ばれながらもその背中を追っていた。探偵稼業の傍らでスカルとして秘密裏に活動する荘吉に、何も知らない翔太郎は焦燥感を募らせる。そんな中、鳴海探偵事務所に一本の電話が... それは翔太郎たちを運命の夜へと誘う、地獄からの依頼だった!!謎の依頼人からもたらされた“切り札”を届けるべく、荘吉の行方を追った翔太郎が見たものとは?翔太郎&フィリップ。二人で一人の探偵で、仮面ライダーWの始まりの夜。その物語の全貌が、いよいよ明かされるーー",
+    "staff_text": "原作: 石ノ森章太郎「仮面ライダーW」「風都探偵」(小学館発行「週刊ビッグコミックスピリッツ」)/監督:椛島洋介/脚本監修:三条 陸/脚本:樋口達人/音楽:中川幸太郎、鳴瀬シュウヘイ",
+    "official_genres": [
+      "ホラー/サスペンス/推理",
+      "SF/ファンタジー"
+    ],
+    "production_year": 2024,
+    "source": "network",
+    "sha256": "2885f7ab2fc88ca0ef6bdd52735a9790e82f6f4c13b348eebdeb87bc6258fa74"
+  },
+  "official_genres": [
+    "ホラー/サスペンス/推理",
+    "SF/ファンタジー"
+  ],
+  "production_year": 2024,
+  "original_credit": "石ノ森章太郎「仮面ライダーW」「風都探偵」(小学館発行「週刊ビッグコミックスピリッツ」)",
+  "source_origin": "漫画",
+  "primary_genre": "ホラー・サスペンス・ミステリー",
+  "speculative_genres": [],
+  "speculative_genre_status": "needs-review",
+  "canonical_tags": [
+    "ホラー・サスペンス・ミステリー",
+    "スペキュレーティブ判定保留",
+    "ミステリー",
+    "推理・謎解き"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "ホラー・サスペンス・ミステリー",
+      "スペキュレーティブ判定保留"
+    ],
+    "subgenre": [
+      "ミステリー"
+    ],
+    "setting": [],
+    "theme": [
+      "推理・謎解き"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "needs-review",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "コミックス",
+        "コミック",
+        "ビッグコミック"
+      ],
+      "evidence_text": "石ノ森章太郎「仮面ライダーW」「風都探偵」(小学館発行「週刊ビッグコミックスピリッツ」)",
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29425"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "ホラー/サスペンス/推理",
+        "SF/ファンタジー"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29425"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "ホラー/サスペンス/推理",
+        "SF/ファンタジー"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29425"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "推理・謎解き": [
+            "探偵"
+          ]
+        },
+        "motif": {},
+        "subgenre": {
+          "ミステリー": [
+            "探偵"
+          ]
+        }
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29425"
+    }
+  }
+}

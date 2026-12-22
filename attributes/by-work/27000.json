@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "27000",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27000",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ONE PIECE STAMPEDE",
+    "synopsis": "「祭り屋」と呼ばれる万博の主催者ブエナ・フェスタからの招待状を手にしたルフィたち麦わらの一味。導かれるまま会場に着くと、華やかなパビリオンが所狭しと並び、世界中から海賊たちが群がる、大きな盛り上がりをみせていた。そこには勢揃いした“最悪の世代”キッドやベッジ、ホーキンスにボニー、さらにはバルトロメオ、キャベンディッシュの姿も!全員の目的はただ一つ、万博の目玉「海賊王(ロジャー)の遺した宝探し」。宝を手に入れ名を上げたい海賊たちによるお宝争奪戦の火蓋が切られた!しかし、海賊たちが熱狂する万博の裏では、別名「最悪の戦争仕掛け人」フェスタの凶行が張り巡らされ、海賊たちを一網打尽にしようとスモーカーたちによる海軍の潜入捜査までもが動き始めていた―――。時代の覇権を左右するお宝争奪戦が熱を帯びる中、突如、元ロジャー海賊団「“鬼”の跡目」と呼ばれた男ダグラス・バレットが乱入。ルフィたちの前に恐るべき脅威となって立ちはだかる!事態の収束を諮る海軍は大将“藤虎”イッショウ、“黄猿”ボルサリーノ、さらには王下七武海“海賊女帝”ハンコック、“世界最強の剣士”ミホークをも召集し、狂乱する海賊と激突!加速する戦乱にはさらに“元王下七武海”クロコダイル、“革命軍参謀総長”サボ、“CP-0”ロブ・ルッチまでもが其々の目的のため姿を現した!お宝争奪戦と海賊万博は予測不能の大混乱へと陥って行く!!",
+    "staff_text": "原作・監修:尾田栄一郎(集英社 週刊「少年ジャンプ」連載)/監督:大塚隆史/脚本:冨岡淳広/大塚隆史/音楽:田中公平/主題歌:WANIMA「GONG」(unBORDE/ワーナーミュージック・ジャパン)",
+    "official_genres": [
+      "アクション/バトル",
+      "ドラマ/青春"
+    ],
+    "production_year": 2019,
+    "source": "network",
+    "sha256": "2840bda6800c22dcdef537b777aeb6c883172b10f14f343a93da0477a7f83c98"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "ドラマ/青春"
+  ],
+  "production_year": 2019,
+  "original_credit": null,
+  "source_origin": "漫画",
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ドラマ・青春",
+    "戦争",
+    "怪異・妖怪",
+    "犯罪・警察"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "バトル・アクション",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "戦争"
+    ],
+    "motif": [
+      "怪異・妖怪",
+      "犯罪・警察"
+    ],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "少年ジャンプ"
+      ],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27000"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27000"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27000"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "戦争": [
+            "戦争"
+          ]
+        },
+        "motif": {
+          "怪異・妖怪": [
+            "鬼"
+          ],
+          "犯罪・警察": [
+            "捜査"
+          ]
+        },
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27000"
+    }
+  }
+}

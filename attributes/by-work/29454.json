@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0.0",
+  "ontology_version": "2.0.0",
+  "work_id": "29454",
+  "attribute_source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454",
+  "attribute_fetched_at": "2026-12-22T02:19:42.358Z",
+  "cache_status": "network-fetched",
+  "official_snapshot": {
+    "title": "ONE PIECE FILM RED",
+    "synopsis": "世界で最も愛されている歌手、ウタ。素性を隠したまま発信するその歌声は“別次元”と評されていた。そんな彼女が初めて公の前に姿を現すライブが開催される。色めき立つ海賊たち、目を光らせる海軍、そして何も知らずにただ彼女の歌声を楽しみにきたルフィ率いる麦わらの一味、ありとあらゆるウタファンが会場を埋め尽くす中、今まさに全世界待望の歌声が響き渡ろうとしていた。物語は、彼女が“シャンクスの娘”という衝撃の事実から動き出す―。「世界を歌で幸せにしたい」とただ願い、ステージに立つウタ。ウタの過去を知る謎の人物・ゴードン、そして垣間見えるシャンクスの影。音楽の島・エレジアで再会したルフィとウタの出会いは12年前のフーシャ村へと遡る。",
+    "staff_text": "原作・総合プロデューサー:尾田栄一郎(集英社 週刊「少年ジャンプ」連載)/監督:谷口悟朗/脚本:黒岩勉/音楽:中田ヤスタカ/主題歌:「新時代 (ウタ from ONE PIECE FILM RED)」Ado(ユニバーサル ミュージック)",
+    "official_genres": [
+      "アクション/バトル",
+      "ドラマ/青春"
+    ],
+    "production_year": 2022,
+    "source": "network",
+    "sha256": "00b076c14f564a6c701fe54a75ed07e6a6978133320d7f07dbf8549d817eab66"
+  },
+  "official_genres": [
+    "アクション/バトル",
+    "ドラマ/青春"
+  ],
+  "production_year": 2022,
+  "original_credit": null,
+  "source_origin": "漫画",
+  "primary_genre": "バトル・アクション",
+  "speculative_genres": [],
+  "speculative_genre_status": "not-applicable",
+  "canonical_tags": [
+    "バトル・アクション",
+    "ドラマ・青春",
+    "音楽・アイドル"
+  ],
+  "ontology_facets": {
+    "source": [
+      "漫画"
+    ],
+    "genre": [
+      "バトル・アクション",
+      "ドラマ・青春"
+    ],
+    "subgenre": [],
+    "setting": [],
+    "theme": [
+      "音楽・アイドル"
+    ],
+    "motif": [],
+    "format": []
+  },
+  "classification_status": "classified",
+  "attribute_confidence": {
+    "source_origin": "verified",
+    "primary_genre": "verified",
+    "canonical_tags": "derived",
+    "ontology_facets": "derived"
+  },
+  "attribute_evidence": {
+    "source_origin": {
+      "rule_id": "origin.publication-credit-manga",
+      "matched_terms": [
+        "少年ジャンプ"
+      ],
+      "evidence_text": null,
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454"
+    },
+    "primary_genre": {
+      "rule_id": "genre.first-official-non-speculative",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "matched_terms": [],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454"
+    },
+    "canonical_tags": {
+      "rule_id": "tags.official-plus-ontology-v2",
+      "official_genres": [
+        "アクション/バトル",
+        "ドラマ/青春"
+      ],
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454"
+    },
+    "ontology_facets": {
+      "rule_id": "ontology.keyword-plus-official-metadata-v2",
+      "matched_terms": {
+        "setting": {},
+        "theme": {
+          "音楽・アイドル": [
+            "音楽",
+            "歌手"
+          ]
+        },
+        "motif": {},
+        "subgenre": {}
+      },
+      "source_url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454"
+    }
+  }
+}
